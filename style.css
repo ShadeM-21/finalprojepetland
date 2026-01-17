@@ -1,0 +1,247 @@
+:root {
+    --ana-renk: #ffffff;
+   
+    --ikincil-renk: #155cd6;
+   
+    --vurgu-renk: #26ff00;
+    
+    --metin-renk: #155cd6;
+ 
+    --mavi: #155cd6;
+    --kart-bg: #ffffff;
+}
+
+.brand-color {
+  color: #155cd6 !important;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--ana-renk);
+    color: var(--metin-renk);
+    line-height: 1.7;
+}
+
+
+.navbar-ozel {
+    background-color: #ffffff !important;
+    border-bottom: 2px solid var(--ikincil-renk);
+    padding: 1rem 0;
+}
+
+.nav-link {
+    color: var(--ikincil-renk) !important;
+    font-weight: 500;
+    margin: 0 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    
+    transition: all 0.3s ease-in-out;
+}
+
+
+.nav-link:hover {
+    color: var(--ikincil-renk) !important;
+    background-color: #26ff00;
+    transform: translateY(-2px);
+}
+
+.btn-ozel {
+    background-color: var(--ikincil-renk);
+    color: var(--mavi);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-ozel {
+  background-color: #155cd6;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+}
+
+
+.btn-ozel:hover {
+    background-color: var(--vurgu-renk);
+    box-shadow: 0 0 15px rgba(244, 63, 94, 0.5);
+    transform: scale(1.05);
+}
+
+
+.hizmet-karti {
+    background-color: var(--kart-bg);
+    border: 1px solid #334155;
+    border-radius: 15px;
+    transition: all 0.4s ease;
+}
+
+
+.hizmet-karti:hover {
+    transform: translateY(-10px);
+    border-color: var(--ikincil-renk);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.hizmet-karti h5 {
+    color: var(--mavi);
+    margin-top: 1rem;
+}
+
+
+.bolum-bosluk {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.footer-ozel {
+    background-color: #155cd6;
+    padding: 40px 0;
+    margin-top: 60px;
+    border-top: 1px solid #00b3ff;
+}
+
+
+.form-control {
+    background-color: var(--kart-bg);
+    border: 1px solid #334155;
+    color: var(--mavi);
+    padding: 15px;
+}
+
+.form-control:focus {
+    background-color: #1e293b;
+    border-color: var(--ikincil-renk);
+    color: var(--mavi);
+    box-shadow: 0 0 0 0.25rem rgba(14, 165, 233, 0.25);
+}
+
+.anayazi {
+  font-size: 3rem;
+  color: #155cd6;
+}
+
+.altyazi {
+  font-size: 1.2rem;
+  color: #155cd6;
+}
+
+
+/* SİPARİŞ PANELİ TEXT ALANI */
+.randevutext {
+  font-size: 3rem;
+  font-family: sans-serif;
+color: #155cd6;
+}
+
+.randevutext2 {
+  font-size: 1rem;
+  font-family: sans-serif;
+color: #155cd6;
+}
+
+/* YÖNETİM PANELİ TEXT ALANI */
+.yonetimtext {
+  font-size: 3rem;
+  font-family: sans-serif;
+color: #155cd6;
+}
+
+.yonetimtext2 {
+  font-size: 1rem;
+  font-family: sans-serif;
+color: #155cd6;
+}
+
+
+/* FORM ALANI */
+.form-control {
+  background-color: #ffffff;
+  border: 1px solid #155cd6;
+  color: #155cd6;
+}
+
+.form-control:focus {
+  border-color: #26ff00;
+  box-shadow: 0 0 0 3px #00aaff;
+  background-color: #ffffff;
+}
+
+.form-tema {
+    background-color: #3fafff;
+}
+
+.form-label {
+    font-family: sans-serif;
+    color: #155cd6;
+}
+
+.musteriyuzde {
+    font-size: 2rem;
+    font-family: sans-serif;
+  color: #155cd6;
+  padding: 5px;
+}
+
+/* FOOTER ALANI */
+.footer-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: sans-serif;
+  font-size: 15px;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+  color: #26ff00;
+}
+
+.footer{
+  background-color: #155cd6;
+}
+
+.footer-logoo{
+  text-decoration: none;
+  font-size: 30px;
+  color: #26ff00;
+}
+
+
+.iletisimtext{
+  font-size: 3rem;
+  font-family: sans-serif;
+color: #155cd6;
+}
+
+.iletisim-footer {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: sans-serif;
+  font-size: 15px;
+}
+
+.navbar-toggler-icon{
+  color: #ffffff;
+  background-color: #155cd6;
+}
+
+.hizmettext{
+  font-size: 3rem;
+  font-family: sans-serif;
+color: #155cd6;
+}
+
+.card{
+border-radius: 15px;
+background-color: #155cd6;
+}
+.card-title{
+color: yellow;
+font-size: bold;
+}
+.card-text{
+color: #ffffff;
+}
+
+
